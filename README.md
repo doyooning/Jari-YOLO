@@ -464,8 +464,75 @@ npx vercel --prod
   Vercel 저장소 특성상 영상은 **짧고 가볍게(수십 MB 이하)** 만드는 걸 권한다.
 - ROI나 상태 규칙을 바꾼 뒤에는 `export_static.py` 를 **다시 실행**해야 배포본에 반영된다.
 
-백엔드까지 함께 띄우고 싶다면 Render/Railway 등에 `backend` 를 올리고
-Vercel 환경변수에 `NEXT_PUBLIC_API_URL=https://<백엔드주소>` 를 넣으면 실시간 API 모드로 동작한다.
+### 7-1. 배포된 프론트 + 로컬 백엔드로 붙이기
+
+발표할 때 내 노트북에서 백엔드를 띄우고, 화면은 Vercel 주소로 보여 주는 방식이다.
+
+```bash
+# 1) 로컬에서 백엔드 실행
+cd backend
+.venv/Scripts/python.exe -m uvicorn app.main:app --port 8000
+```
+
+```text
+# 2) 배포 주소에 ?api= 를 붙여서 접속
+https://<배포주소>/?api=http://localhost:8000
+```
+
+한 번 접속하면 주소가 브라우저에 저장돼서, 이후에는 쿼리 없이 접속해도 계속 로컬 백엔드를 본다.
+헤더에 `라이브 API · http://localhost:8000` 이라고 표시된다.
+
+정적 모드로 되돌리려면:
+
+```text
+https://<배포주소>/?api=
+```
+
+**`NEXT_PUBLIC_API_URL` 로는 이걸 할 수 없다.** `NEXT_PUBLIC_*` 는 빌드 시점에 번들에 박히기
+때문에, Vercel 환경변수를 바꾸면 재배포해야 하고 그 빌드는 항상 그 주소만 본다.
+`?api=` 는 재배포 없이 런타임에 바꾸려고 넣은 장치다.
+
+주의할 점:
+
+- **브라우저 제약** — https 페이지에서 http 를 호출하는 형태다. `localhost` / `127.0.0.1` 은
+  예외로 허용되어 **Chrome · Edge · Firefox 에서는 동작하지만, Safari 는 차단한다.**
+  발표는 Chrome 계열로 하는 게 안전하다.
+- **내 컴퓨터에서만 보인다** — `localhost` 는 접속한 사람의 컴퓨터를 가리킨다.
+  다른 사람이 같은 링크로 들어오면 백엔드에 연결되지 않고 에러가 뜬다.
+  청중도 같이 봐야 한다면 아래 터널 방식을 쓴다.
+- CORS 는 이미 전체 허용(`allow_origins=["*"]`)이라 따로 설정할 게 없다.
+
+### 7-2. 다른 사람도 볼 수 있게 하려면 (터널)
+
+로컬 백엔드를 임시 https 주소로 노출한다. Safari 문제도 같이 해결된다.
+
+```bash
+# cloudflared 예시 — 설치 후
+cloudflared tunnel --url http://localhost:8000
+# → https://xxxx-yyyy.trycloudflare.com 같은 주소가 발급된다
+```
+
+```text
+https://<배포주소>/?api=https://xxxx-yyyy.trycloudflare.com
+```
+
+발급 주소는 실행할 때마다 바뀌므로 발표 직전에 한 번 갱신해 주면 된다.
+
+### 7-3. 백엔드를 아예 배포하려면
+
+Render/Railway 등에 `backend` 를 올리고 Vercel 환경변수에
+`NEXT_PUBLIC_API_URL=https://<백엔드주소>` 를 넣은 뒤 재배포하면 기본값이 라이브 API 모드가 된다.
+
+### 어느 방식을 쓸까
+
+| 상황 | 방식 |
+| --- | --- |
+| 그냥 화면만 보여 주면 됨 | **정적 모드** (지금 배포된 상태 그대로, 백엔드 불필요) |
+| 내 노트북에서 시연, 청중은 화면만 봄 | **7-1 로컬 백엔드 + `?api=localhost`** |
+| 청중이 각자 링크로 들어옴 | **7-2 터널** 또는 정적 모드 |
+
+정적 모드에도 영상과 타임라인이 모두 들어 있어서 화면상 결과는 라이브 API 모드와 같다.
+차이는 ROI/설정을 바꿨을 때 즉시 반영되는지 여부뿐이다.
 
 ---
 

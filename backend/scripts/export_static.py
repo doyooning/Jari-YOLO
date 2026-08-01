@@ -16,8 +16,10 @@ ROI 나 상태 규칙을 바꾼 뒤에는 이 스크립트를 다시 실행해�
 
 from __future__ import annotations
 
+import argparse
 import json
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -34,7 +36,40 @@ STATIC_DIR = BACKEND_DIR.parent / "frontend" / "public" / "static"
 SIZE_WARN_MB = 40
 
 
+def _encode_for_web(src: Path, dst: Path, max_height: int) -> None:
+    """웹 배포용으로 다시 인코딩한다(H.264 + faststart, 높이 제한).
+
+    화면에서는 최대 72vh 정도로만 보여 주므로 원본 해상도를 그대로 올릴 필요가 없다.
+    ffmpeg 은 imageio-ffmpeg 패키지에 포함된 바이너리를 쓴다.
+    """
+    import imageio_ffmpeg
+
+    subprocess.run(
+        [
+            imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
+            "-i", str(src),
+            # 원본이 이미 작으면 키우지 않는다
+            "-vf", f"scale=-2:'min({max_height},ih)'",
+            "-vcodec", "libx264", "-pix_fmt", "yuv420p",
+            "-crf", "24", "-preset", "slow",
+            "-movflags", "+faststart",
+            "-an",  # 발표용이라 음성은 뺀다
+            str(dst),
+        ],
+        check=True,
+    )
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Vercel 배포용 정적 데이터 내보내기")
+    parser.add_argument(
+        "--max-height",
+        type=int,
+        default=0,
+        help="영상을 이 높이로 줄여 다시 인코딩한다(0이면 원본 그대로 복사). 예: 960",
+    )
+    args = parser.parse_args()
+
     STATIC_DIR.mkdir(parents=True, exist_ok=True)
     settings = load_settings()
     source_summaries = []
@@ -45,11 +80,22 @@ def main() -> None:
         # 1) 영상 복사
         static_video_name: str | None = None
         if assets.has_video and assets.videoPath is not None:
-            static_video_name = f"{source.sourceId}{assets.videoPath.suffix}"
-            target = STATIC_DIR / static_video_name
-            shutil.copyfile(assets.videoPath, target)
-            size_mb = target.stat().st_size / (1024 * 1024)
-            print(f"  영상 복사: {target.name} ({size_mb:.1f} MB)")
+            before_mb = assets.videoPath.stat().st_size / (1024 * 1024)
+            if args.max_height > 0:
+                static_video_name = f"{source.sourceId}.mp4"
+                target = STATIC_DIR / static_video_name
+                _encode_for_web(assets.videoPath, target, args.max_height)
+                size_mb = target.stat().st_size / (1024 * 1024)
+                print(
+                    f"  영상 인코딩: {target.name} "
+                    f"({before_mb:.1f} MB → {size_mb:.1f} MB, 높이 {args.max_height}px)"
+                )
+            else:
+                static_video_name = f"{source.sourceId}{assets.videoPath.suffix}"
+                target = STATIC_DIR / static_video_name
+                shutil.copyfile(assets.videoPath, target)
+                size_mb = target.stat().st_size / (1024 * 1024)
+                print(f"  영상 복사: {target.name} ({size_mb:.1f} MB)")
             if size_mb > SIZE_WARN_MB:
                 print(
                     f"  ! {target.name} 이 {size_mb:.0f}MB 입니다. "

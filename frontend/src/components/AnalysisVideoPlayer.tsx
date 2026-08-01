@@ -110,14 +110,16 @@ export default function AnalysisVideoPlayer({
   }
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-slate-700 bg-black">
+    // 세로(9:16) 영상이라 고정 비율 박스를 쓰지 않는다.
+    // 높이만 제한하고 영상 자체 비율을 유지해 가운데 정렬한다.
+    <div className="flex justify-center overflow-hidden rounded-2xl border border-slate-700 bg-black">
       <video
         ref={videoRef}
         src={videoUrl(sourceId, videoFileName)}
         controls
         playsInline
         preload="metadata"
-        className="aspect-video w-full"
+        className="max-h-[72vh] w-auto max-w-full"
         onTimeUpdate={(e) => onTimeChange(e.currentTarget.currentTime)}
         onSeeked={(e) => onTimeChange(e.currentTarget.currentTime)}
         onError={() => setVideoFailed(true)}

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import AnalysisVideoPlayer from "@/components/AnalysisVideoPlayer";
 import SourceTabs from "@/components/SourceTabs";
 import TableStatusCard from "@/components/TableStatusCard";
-import { fetchSources, fetchTimeline, sampleAt, usingLiveApi } from "@/lib/api";
+import { apiBase, fetchSources, fetchTimeline, sampleAt } from "@/lib/api";
 import type { SourceOut, TimelineOut } from "@/types/analysis";
 
 export default function Home() {
@@ -14,6 +14,12 @@ export default function Home() {
   const [currentTime, setCurrentTime] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  // 서버 렌더링 시점에는 localStorage/쿼리를 볼 수 없으므로 마운트 후에 확정한다.
+  const [base, setBase] = useState<string | null>(null);
+
+  useEffect(() => {
+    setBase(apiBase());
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -64,9 +70,9 @@ export default function Home() {
           YOLO 분석 영상의 프레임별 탐지 결과를 테이블 ROI에 매핑해 카페 테이블
           이용 상태를 판단합니다.
         </p>
-        {!usingLiveApi && (
-          <p className="mt-2 inline-block rounded-md bg-slate-800/60 px-2 py-1 text-xs text-slate-400">
-            정적 데이터 모드 (NEXT_PUBLIC_API_URL 미설정)
+        {base !== null && (
+          <p className="mt-2 inline-block rounded-md bg-slate-800/60 px-2 py-1 font-mono text-xs text-slate-400">
+            {base ? `라이브 API · ${base}` : "정적 데이터 모드"}
           </p>
         )}
       </header>
