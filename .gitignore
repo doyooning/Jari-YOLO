@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+
+# 업로드된 원본/분석 영상 (용량이 커서 저장소에 넣지 않는다)
+backend/data/uploads/**/annotated.*
+backend/data/uploads/**/meta.json
+backend/data/processed/*
+!backend/data/processed/.gitkeep
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.env.local
+
+# Vercel 배포본에 올릴 영상은 별도로 판단 (기본은 제외)
+frontend/public/static/*.mp4
+frontend/public/static/*.webm
+
+# ROI 확인용으로 복사해 둔 영상 (frames.html 은 유지)
+frontend/public/tmp/*.mp4
+frontend/public/tmp/*.webm
+
+# 원본/결과 영상 (용량이 커서 git 에 넣지 않는다)
+dataset/*.mp4
+
+prompt/
+

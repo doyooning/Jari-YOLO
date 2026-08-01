@@ -1,0 +1,9 @@
+fastapi>=0.118
+uvicorn[standard]>=0.37
+python-multipart>=0.0.20
+pydantic>=2.12
+
+# 아래 둘은 서비스 실행에는 필요 없고, ROI 확인/영상 변환 스크립트에만 쓴다.
+# scripts/render_roi_overlay.py 가 프레임을 뽑아 ROI를 그릴 때 사용.
+imageio-ffmpeg>=0.5   # ffmpeg 바이너리 포함 (별도 설치 불필요)
+pillow>=11

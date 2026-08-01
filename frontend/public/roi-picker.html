@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ROI 좌표 찍기 · jari-yolo</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px;
+    background: #060911; color: #e2e8f0;
+    font-family: ui-sans-serif, system-ui, "Malgun Gothic", sans-serif;
+  }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .hint { color: #94a3b8; font-size: 13px; margin: 0 0 20px; line-height: 1.6; }
+  .layout { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
+  .stage { position: relative; line-height: 0; border: 1px solid #334155; border-radius: 12px; overflow: hidden; background: #000; }
+  video, canvas { display: block; max-height: 78vh; }
+  canvas { position: absolute; inset: 0; cursor: crosshair; }
+  .panel { flex: 1; min-width: 340px; }
+  fieldset { border: 1px solid #334155; border-radius: 10px; padding: 12px 14px; margin: 0 0 14px; }
+  legend { color: #94a3b8; font-size: 12px; padding: 0 6px; }
+  label { display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px; }
+  select, input[type=file], button {
+    font: inherit; color: #e2e8f0; background: #1e293b;
+    border: 1px solid #475569; border-radius: 8px; padding: 7px 10px;
+  }
+  select { width: 100%; }
+  button { cursor: pointer; }
+  button:hover { background: #334155; }
+  button.primary { background: #0ea5e9; border-color: #0ea5e9; color: #04121e; font-weight: 600; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  textarea {
+    width: 100%; height: 300px; font-family: ui-monospace, Consolas, monospace;
+    font-size: 12px; background: #0b1220; color: #cbd5e1;
+    border: 1px solid #334155; border-radius: 8px; padding: 10px; resize: vertical;
+  }
+  .meta { font-size: 12px; color: #64748b; margin-top: 8px; font-family: ui-monospace, monospace; }
+  .zone-object { color: #fbbf24; }
+  .zone-seat { color: #38bdf8; }
+  .warn { color: #fca5a5; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>ROI 좌표 찍기</h1>
+<p class="hint">
+  분석할 영상을 열고, 영상 위를 <b>클릭해서 다각형 꼭짓점</b>을 순서대로 찍으세요.
+  결과 JSON을 <code>backend/config/sources.json</code> 에 붙여 넣으면 됩니다.<br />
+  <span class="zone-object">objectZone(노랑)</span> = 테이블 위 물건(컵·접시·가방·노트북·책)을 배정할 영역 ·
+  <span class="zone-seat">seatZone(하늘)</span> = 그 테이블에 앉은 사람을 배정할 영역.
+  seatZone은 <b>테이블끼리 겹치지 않게</b> 그리는 게 중요합니다.
+</p>
+
+<div class="layout">
+  <div class="stage" id="stage">
+    <video id="video" controls playsinline></video>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div class="panel">
+    <fieldset>
+      <legend>1 · 영상</legend>
+      <input type="file" id="file" accept="video/mp4,video/*" />
+      <div class="meta" id="meta">영상을 선택하세요</div>
+    </fieldset>
+
+    <fieldset>
+      <legend>2 · 그릴 영역</legend>
+      <label for="camera">카메라</label>
+      <select id="camera">
+        <option value="camera-a">카메라 A · 테이블 1</option>
+        <option value="camera-b">카메라 B · 테이블 2, 3</option>
+      </select>
+      <label for="zone" style="margin-top:10px">영역</label>
+      <select id="zone"></select>
+      <div class="row">
+        <button id="undo">마지막 점 취소</button>
+        <button id="clearZone">이 영역 지우기</button>
+        <button id="clearAll">전체 지우기</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>3 · 결과</legend>
+      <textarea id="out" readonly></textarea>
+      <div class="row">
+        <button class="primary" id="copy">복사</button>
+      </div>
+      <div class="meta" id="status"></div>
+    </fieldset>
+  </div>
+</div>
+
+<script>
+// backend/config/sources.json 의 구성과 맞춰 둔다.
+const TABLES = { "camera-a": [1], "camera-b": [2, 3] };
+const NAMES  = { "camera-a": "카메라 A", "camera-b": "카메라 B" };
+
+const video = document.getElementById("video");
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+const cameraSel = document.getElementById("camera");
+const zoneSel = document.getElementById("zone");
+const out = document.getElementById("out");
+const meta = document.getElementById("meta");
+const status = document.getElementById("status");
+
+// { "camera-a": { 1: {objectZone: [], seatZone: []}, ... } }
+const store = {};
+for (const cam of Object.keys(TABLES)) {
+  store[cam] = {};
+  for (const id of TABLES[cam]) store[cam][id] = { objectZone: [], seatZone: [] };
+}
+
+let nativeW = 0, nativeH = 0;
+
+function refreshZoneOptions() {
+  const cam = cameraSel.value;
+  zoneSel.innerHTML = "";
+  for (const id of TABLES[cam]) {
+    for (const zone of ["objectZone", "seatZone"]) {
+      const opt = document.createElement("option");
+      opt.value = id + ":" + zone;
+      opt.textContent = `${id}번 테이블 · ${zone === "objectZone" ? "objectZone (물건)" : "seatZone (사람)"}`;
+      zoneSel.appendChild(opt);
+    }
+  }
+  draw();
+  render();
+}
+
+function currentZone() {
+  const [id, zone] = zoneSel.value.split(":");
+  return { tableId: Number(id), zone };
+}
+
+document.getElementById("file").addEventListener("change", (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  video.src = URL.createObjectURL(f);
+  video.addEventListener("loadedmetadata", () => {
+    nativeW = video.videoWidth;
+    nativeH = video.videoHeight;
+    resize();
+    meta.textContent = `${f.name} · ${nativeW}x${nativeH} · ${video.duration.toFixed(1)}초`;
+    render();
+  }, { once: true });
+});
+
+function resize() {
+  const rect = video.getBoundingClientRect();
+  canvas.width = rect.width;
+  canvas.height = rect.height;
+  canvas.style.width = rect.width + "px";
+  canvas.style.height = rect.height + "px";
+  draw();
+}
+window.addEventListener("resize", resize);
+video.addEventListener("loadeddata", resize);
+video.addEventListener("seeked", draw);
+video.addEventListener("timeupdate", draw);
+
+canvas.addEventListener("click", (e) => {
+  if (!nativeW) return;
+  const rect = canvas.getBoundingClientRect();
+  // 표시 좌표 → 영상 원본 픽셀 좌표
+  const x = Math.round((e.clientX - rect.left) / rect.width * nativeW);
+  const y = Math.round((e.clientY - rect.top) / rect.height * nativeH);
+  const { tableId, zone } = currentZone();
+  store[cameraSel.value][tableId][zone].push([x, y]);
+  draw();
+  render();
+});
+
+function colorFor(zone, active) {
+  if (zone === "objectZone") return active ? "#fbbf24" : "rgba(251,191,36,0.35)";
+  return active ? "#38bdf8" : "rgba(56,189,248,0.35)";
+}
+
+function draw() {
+  if (!canvas.width) return;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (!nativeW) return;
+  const sx = canvas.width / nativeW, sy = canvas.height / nativeH;
+  const cur = currentZone();
+
+  for (const tableId of TABLES[cameraSel.value]) {
+    for (const zone of ["objectZone", "seatZone"]) {
+      const pts = store[cameraSel.value][tableId][zone];
+      if (!pts.length) continue;
+      const active = cur.tableId === tableId && cur.zone === zone;
+      ctx.strokeStyle = colorFor(zone, active);
+      ctx.fillStyle = colorFor(zone, active).replace("rgb", "rgba").includes("rgba")
+        ? colorFor(zone, active) : colorFor(zone, active);
+      ctx.lineWidth = active ? 2.5 : 1.5;
+
+      ctx.beginPath();
+      pts.forEach(([px, py], i) => {
+        const cx = px * sx, cy = py * sy;
+        i === 0 ? ctx.moveTo(cx, cy) : ctx.lineTo(cx, cy);
+      });
+      if (pts.length >= 3) ctx.closePath();
+      ctx.stroke();
+
+      if (pts.length >= 3) {
+        ctx.globalAlpha = active ? 0.18 : 0.08;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+
+      pts.forEach(([px, py]) => {
+        ctx.beginPath();
+        ctx.arc(px * sx, py * sy, active ? 4 : 3, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      if (pts.length) {
+        ctx.fillStyle = active ? "#f8fafc" : "#94a3b8";
+        ctx.font = "12px sans-serif";
+        ctx.fillText(`${tableId} ${zone === "objectZone" ? "obj" : "seat"}`,
+                     pts[0][0] * sx + 6, pts[0][1] * sy - 6);
+      }
+    }
+  }
+}
+
+function render() {
+  const cam = cameraSel.value;
+  const tables = TABLES[cam].map((id) => ({
+    tableId: id,
+    name: `${id}번 테이블`,
+    objectZone: store[cam][id].objectZone,
+    seatZone: store[cam][id].seatZone,
+  }));
+
+  const block = {
+    sourceId: cam,
+    sourceName: NAMES[cam],
+    width: nativeW || 1080,
+    height: nativeH || 1920,
+    tables,
+  };
+
+  out.value = JSON.stringify(block, null, 2);
+
+  const problems = [];
+  for (const t of tables) {
+    if (t.objectZone.length && t.objectZone.length < 3) problems.push(`${t.tableId}번 objectZone 꼭짓점이 3개 미만`);
+    if (t.seatZone.length && t.seatZone.length < 3) problems.push(`${t.tableId}번 seatZone 꼭짓점이 3개 미만`);
+    if (!t.objectZone.length && !t.seatZone.length) problems.push(`${t.tableId}번 테이블 미설정`);
+  }
+  status.innerHTML = problems.length
+    ? '<span class="warn">' + problems.join(" · ") + "</span>"
+    : "sources.json 의 해당 카메라 블록을 통째로 교체하세요.";
+}
+
+document.getElementById("undo").addEventListener("click", () => {
+  const { tableId, zone } = currentZone();
+  store[cameraSel.value][tableId][zone].pop();
+  draw(); render();
+});
+document.getElementById("clearZone").addEventListener("click", () => {
+  const { tableId, zone } = currentZone();
+  store[cameraSel.value][tableId][zone] = [];
+  draw(); render();
+});
+document.getElementById("clearAll").addEventListener("click", () => {
+  for (const id of TABLES[cameraSel.value]) {
+    store[cameraSel.value][id] = { objectZone: [], seatZone: [] };
+  }
+  draw(); render();
+});
+document.getElementById("copy").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(out.value);
+  status.textContent = "복사했습니다.";
+});
+
+cameraSel.addEventListener("change", refreshZoneOptions);
+zoneSel.addEventListener("change", () => { draw(); });
+
+refreshZoneOptions();
+</script>
+</body>
+</html>

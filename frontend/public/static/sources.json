@@ -1,0 +1,44 @@
+[
+  {
+    "sourceId": "camera-a",
+    "sourceName": "카메라 A",
+    "width": 1088,
+    "height": 1920,
+    "tables": [
+      {
+        "tableId": 1,
+        "name": "1번 테이블",
+        "hasRoi": true
+      },
+      {
+        "tableId": 2,
+        "name": "2번 테이블",
+        "hasRoi": true
+      }
+    ],
+    "hasVideo": true,
+    "hasDetections": true,
+    "videoFileName": "camera-a.mp4"
+  },
+  {
+    "sourceId": "camera-b",
+    "sourceName": "카메라 B",
+    "width": 1088,
+    "height": 1920,
+    "tables": [
+      {
+        "tableId": 3,
+        "name": "3번 테이블",
+        "hasRoi": true
+      },
+      {
+        "tableId": 4,
+        "name": "4번 테이블",
+        "hasRoi": true
+      }
+    ],
+    "hasVideo": true,
+    "hasDetections": true,
+    "videoFileName": "camera-b.mp4"
+  }
+]

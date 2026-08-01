@@ -1,0 +1,4474 @@
+{
+  "sourceId": "camera-a",
+  "videoFileName": "test1.mp4",
+  "width": 1088,
+  "height": 1920,
+  "fps": 30.008,
+  "frames": [
+    {
+      "frameIndex": 0,
+      "timeSeconds": 0.0,
+      "detections": []
+    },
+    {
+      "frameIndex": 15,
+      "timeSeconds": 0.5,
+      "detections": []
+    },
+    {
+      "frameIndex": 30,
+      "timeSeconds": 1.0,
+      "detections": []
+    },
+    {
+      "frameIndex": 45,
+      "timeSeconds": 1.5,
+      "detections": []
+    },
+    {
+      "frameIndex": 60,
+      "timeSeconds": 1.999,
+      "detections": []
+    },
+    {
+      "frameIndex": 75,
+      "timeSeconds": 2.499,
+      "detections": []
+    },
+    {
+      "frameIndex": 90,
+      "timeSeconds": 2.999,
+      "detections": []
+    },
+    {
+      "frameIndex": 105,
+      "timeSeconds": 3.499,
+      "detections": []
+    },
+    {
+      "frameIndex": 120,
+      "timeSeconds": 3.999,
+      "detections": []
+    },
+    {
+      "frameIndex": 135,
+      "timeSeconds": 4.499,
+      "detections": []
+    },
+    {
+      "frameIndex": 150,
+      "timeSeconds": 4.999,
+      "detections": []
+    },
+    {
+      "frameIndex": 165,
+      "timeSeconds": 5.499,
+      "detections": []
+    },
+    {
+      "frameIndex": 180,
+      "timeSeconds": 5.998,
+      "detections": []
+    },
+    {
+      "frameIndex": 195,
+      "timeSeconds": 6.498,
+      "detections": []
+    },
+    {
+      "frameIndex": 210,
+      "timeSeconds": 6.998,
+      "detections": []
+    },
+    {
+      "frameIndex": 225,
+      "timeSeconds": 7.498,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6593,
+          "bbox": {
+            "x1": 857.0,
+            "y1": 566.0,
+            "x2": 1025.0,
+            "y2": 747.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 240,
+      "timeSeconds": 7.998,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.484,
+          "bbox": {
+            "x1": 665.0,
+            "y1": 572.0,
+            "x2": 834.0,
+            "y2": 739.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 255,
+      "timeSeconds": 8.498,
+      "detections": []
+    },
+    {
+      "frameIndex": 270,
+      "timeSeconds": 8.998,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4619,
+          "bbox": {
+            "x1": 547.0,
+            "y1": 737.0,
+            "x2": 730.0,
+            "y2": 994.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 285,
+      "timeSeconds": 9.497,
+      "detections": []
+    },
+    {
+      "frameIndex": 300,
+      "timeSeconds": 9.997,
+      "detections": []
+    },
+    {
+      "frameIndex": 315,
+      "timeSeconds": 10.497,
+      "detections": []
+    },
+    {
+      "frameIndex": 330,
+      "timeSeconds": 10.997,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8151,
+          "bbox": {
+            "x1": 212.0,
+            "y1": 871.0,
+            "x2": 387.0,
+            "y2": 1073.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8404,
+          "bbox": {
+            "x1": 435.0,
+            "y1": 928.0,
+            "x2": 582.0,
+            "y2": 1034.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 345,
+      "timeSeconds": 11.497,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8281,
+          "bbox": {
+            "x1": 434.0,
+            "y1": 927.0,
+            "x2": 579.0,
+            "y2": 1033.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9032,
+          "bbox": {
+            "x1": 223.0,
+            "y1": 936.0,
+            "x2": 368.0,
+            "y2": 1149.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 360,
+      "timeSeconds": 11.997,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6067,
+          "bbox": {
+            "x1": 252.0,
+            "y1": 773.0,
+            "x2": 372.0,
+            "y2": 925.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7935,
+          "bbox": {
+            "x1": 433.0,
+            "y1": 929.0,
+            "x2": 578.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8795,
+          "bbox": {
+            "x1": 219.0,
+            "y1": 934.0,
+            "x2": 361.0,
+            "y2": 1170.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 375,
+      "timeSeconds": 12.497,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.7857,
+          "bbox": {
+            "x1": 430.0,
+            "y1": 928.0,
+            "x2": 578.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8504,
+          "bbox": {
+            "x1": 220.0,
+            "y1": 940.0,
+            "x2": 373.0,
+            "y2": 1178.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 390,
+      "timeSeconds": 12.997,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8043,
+          "bbox": {
+            "x1": 226.0,
+            "y1": 978.0,
+            "x2": 382.0,
+            "y2": 1176.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8143,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 932.0,
+            "x2": 574.0,
+            "y2": 1033.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 405,
+      "timeSeconds": 13.496,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8057,
+          "bbox": {
+            "x1": 435.0,
+            "y1": 931.0,
+            "x2": 575.0,
+            "y2": 1032.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8606,
+          "bbox": {
+            "x1": 230.0,
+            "y1": 956.0,
+            "x2": 380.0,
+            "y2": 1179.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 420,
+      "timeSeconds": 13.996,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8089,
+          "bbox": {
+            "x1": 440.0,
+            "y1": 930.0,
+            "x2": 578.0,
+            "y2": 1033.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8829,
+          "bbox": {
+            "x1": 234.0,
+            "y1": 947.0,
+            "x2": 396.0,
+            "y2": 1201.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 435,
+      "timeSeconds": 14.496,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8089,
+          "bbox": {
+            "x1": 438.0,
+            "y1": 932.0,
+            "x2": 579.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.856,
+          "bbox": {
+            "x1": 238.0,
+            "y1": 956.0,
+            "x2": 405.0,
+            "y2": 1196.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 450,
+      "timeSeconds": 14.996,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4981,
+          "bbox": {
+            "x1": 286.0,
+            "y1": 787.0,
+            "x2": 378.0,
+            "y2": 922.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8205,
+          "bbox": {
+            "x1": 433.0,
+            "y1": 931.0,
+            "x2": 575.0,
+            "y2": 1032.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8809,
+          "bbox": {
+            "x1": 232.0,
+            "y1": 955.0,
+            "x2": 399.0,
+            "y2": 1194.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 465,
+      "timeSeconds": 15.496,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6115,
+          "bbox": {
+            "x1": 225.0,
+            "y1": 774.0,
+            "x2": 337.0,
+            "y2": 933.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8097,
+          "bbox": {
+            "x1": 435.0,
+            "y1": 931.0,
+            "x2": 575.0,
+            "y2": 1032.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9037,
+          "bbox": {
+            "x1": 234.0,
+            "y1": 948.0,
+            "x2": 394.0,
+            "y2": 1186.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 480,
+      "timeSeconds": 15.996,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.5849,
+          "bbox": {
+            "x1": 265.0,
+            "y1": 777.0,
+            "x2": 370.0,
+            "y2": 920.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8269,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 932.0,
+            "x2": 575.0,
+            "y2": 1033.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8286,
+          "bbox": {
+            "x1": 228.0,
+            "y1": 962.0,
+            "x2": 393.0,
+            "y2": 1197.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 495,
+      "timeSeconds": 16.496,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8249,
+          "bbox": {
+            "x1": 439.0,
+            "y1": 932.0,
+            "x2": 575.0,
+            "y2": 1033.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8727,
+          "bbox": {
+            "x1": 234.0,
+            "y1": 960.0,
+            "x2": 401.0,
+            "y2": 1195.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 510,
+      "timeSeconds": 16.995,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8757,
+          "bbox": {
+            "x1": 265.0,
+            "y1": 888.0,
+            "x2": 468.0,
+            "y2": 1151.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 525,
+      "timeSeconds": 17.495,
+      "detections": []
+    },
+    {
+      "frameIndex": 540,
+      "timeSeconds": 17.995,
+      "detections": []
+    },
+    {
+      "frameIndex": 555,
+      "timeSeconds": 18.495,
+      "detections": []
+    },
+    {
+      "frameIndex": 570,
+      "timeSeconds": 18.995,
+      "detections": []
+    },
+    {
+      "frameIndex": 585,
+      "timeSeconds": 19.495,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.5475,
+          "bbox": {
+            "x1": 682.0,
+            "y1": 958.0,
+            "x2": 780.0,
+            "y2": 1025.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 600,
+      "timeSeconds": 19.995,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4025,
+          "bbox": {
+            "x1": 342.0,
+            "y1": 776.0,
+            "x2": 435.0,
+            "y2": 918.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8602,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 959.0,
+            "x2": 799.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 615,
+      "timeSeconds": 20.495,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6308,
+          "bbox": {
+            "x1": 228.0,
+            "y1": 785.0,
+            "x2": 351.0,
+            "y2": 936.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7783,
+          "bbox": {
+            "x1": 445.0,
+            "y1": 934.0,
+            "x2": 578.0,
+            "y2": 1026.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8857,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 959.0,
+            "x2": 802.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 630,
+      "timeSeconds": 20.994,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7094,
+          "bbox": {
+            "x1": 217.0,
+            "y1": 782.0,
+            "x2": 340.0,
+            "y2": 940.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.786,
+          "bbox": {
+            "x1": 440.0,
+            "y1": 933.0,
+            "x2": 574.0,
+            "y2": 1027.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8958,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 803.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 645,
+      "timeSeconds": 21.494,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7018,
+          "bbox": {
+            "x1": 237.0,
+            "y1": 782.0,
+            "x2": 361.0,
+            "y2": 942.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7696,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 933.0,
+            "x2": 573.0,
+            "y2": 1027.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8941,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 958.0,
+            "x2": 803.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 660,
+      "timeSeconds": 21.994,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7734,
+          "bbox": {
+            "x1": 263.0,
+            "y1": 783.0,
+            "x2": 374.0,
+            "y2": 940.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9142,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 960.0,
+            "x2": 801.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 675,
+      "timeSeconds": 22.494,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6741,
+          "bbox": {
+            "x1": 269.0,
+            "y1": 781.0,
+            "x2": 387.0,
+            "y2": 932.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7563,
+          "bbox": {
+            "x1": 468.0,
+            "y1": 903.0,
+            "x2": 576.0,
+            "y2": 1026.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8972,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 960.0,
+            "x2": 802.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 690,
+      "timeSeconds": 22.994,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7104,
+          "bbox": {
+            "x1": 285.0,
+            "y1": 790.0,
+            "x2": 386.0,
+            "y2": 935.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8719,
+          "bbox": {
+            "x1": 464.0,
+            "y1": 913.0,
+            "x2": 601.0,
+            "y2": 1038.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8992,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 959.0,
+            "x2": 803.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 705,
+      "timeSeconds": 23.494,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6121,
+          "bbox": {
+            "x1": 286.0,
+            "y1": 788.0,
+            "x2": 387.0,
+            "y2": 941.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8894,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 959.0,
+            "x2": 805.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9285,
+          "bbox": {
+            "x1": 454.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 720,
+      "timeSeconds": 23.994,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7055,
+          "bbox": {
+            "x1": 265.0,
+            "y1": 785.0,
+            "x2": 374.0,
+            "y2": 941.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8948,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 959.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9257,
+          "bbox": {
+            "x1": 456.0,
+            "y1": 925.0,
+            "x2": 589.0,
+            "y2": 1029.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 735,
+      "timeSeconds": 24.493,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6648,
+          "bbox": {
+            "x1": 238.0,
+            "y1": 785.0,
+            "x2": 364.0,
+            "y2": 944.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8808,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 961.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9178,
+          "bbox": {
+            "x1": 453.0,
+            "y1": 925.0,
+            "x2": 588.0,
+            "y2": 1029.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 750,
+      "timeSeconds": 24.993,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6516,
+          "bbox": {
+            "x1": 274.0,
+            "y1": 789.0,
+            "x2": 387.0,
+            "y2": 945.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8742,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9143,
+          "bbox": {
+            "x1": 444.0,
+            "y1": 927.0,
+            "x2": 597.0,
+            "y2": 1033.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 765,
+      "timeSeconds": 25.493,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8852,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 803.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9144,
+          "bbox": {
+            "x1": 451.0,
+            "y1": 923.0,
+            "x2": 591.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 780,
+      "timeSeconds": 25.993,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8692,
+          "bbox": {
+            "x1": 454.0,
+            "y1": 925.0,
+            "x2": 599.0,
+            "y2": 1035.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8903,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 795,
+      "timeSeconds": 26.493,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4134,
+          "bbox": {
+            "x1": 426.0,
+            "y1": 813.0,
+            "x2": 545.0,
+            "y2": 953.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.6689,
+          "bbox": {
+            "x1": 423.0,
+            "y1": 836.0,
+            "x2": 582.0,
+            "y2": 1019.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7943,
+          "bbox": {
+            "x1": 453.0,
+            "y1": 929.0,
+            "x2": 603.0,
+            "y2": 1036.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8926,
+          "bbox": {
+            "x1": 689.0,
+            "y1": 960.0,
+            "x2": 805.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 810,
+      "timeSeconds": 26.993,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8587,
+          "bbox": {
+            "x1": 689.0,
+            "y1": 961.0,
+            "x2": 804.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 825,
+      "timeSeconds": 27.493,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8275,
+          "bbox": {
+            "x1": 690.0,
+            "y1": 961.0,
+            "x2": 802.0,
+            "y2": 1044.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 840,
+      "timeSeconds": 27.993,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.9037,
+          "bbox": {
+            "x1": 426.0,
+            "y1": 912.0,
+            "x2": 592.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 855,
+      "timeSeconds": 28.492,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4505,
+          "bbox": {
+            "x1": 862.0,
+            "y1": 591.0,
+            "x2": 1010.0,
+            "y2": 767.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.7332,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 960.0,
+            "x2": 818.0,
+            "y2": 1047.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9049,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 586.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 870,
+      "timeSeconds": 28.992,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.6864,
+          "bbox": {
+            "x1": 964.0,
+            "y1": 924.0,
+            "x2": 1067.0,
+            "y2": 1085.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8732,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 963.0,
+            "x2": 805.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8912,
+          "bbox": {
+            "x1": 440.0,
+            "y1": 927.0,
+            "x2": 586.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 885,
+      "timeSeconds": 29.492,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8755,
+          "bbox": {
+            "x1": 435.0,
+            "y1": 929.0,
+            "x2": 585.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8854,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 963.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 900,
+      "timeSeconds": 29.992,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8791,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 961.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8975,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 924.0,
+            "x2": 585.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 915,
+      "timeSeconds": 30.492,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8859,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9029,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 923.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 930,
+      "timeSeconds": 30.992,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8865,
+          "bbox": {
+            "x1": 684.0,
+            "y1": 961.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9023,
+          "bbox": {
+            "x1": 444.0,
+            "y1": 924.0,
+            "x2": 586.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 945,
+      "timeSeconds": 31.492,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8912,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9006,
+          "bbox": {
+            "x1": 444.0,
+            "y1": 924.0,
+            "x2": 587.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 960,
+      "timeSeconds": 31.991,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8918,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9021,
+          "bbox": {
+            "x1": 444.0,
+            "y1": 923.0,
+            "x2": 586.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 975,
+      "timeSeconds": 32.491,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8875,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 961.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.888,
+          "bbox": {
+            "x1": 438.0,
+            "y1": 926.0,
+            "x2": 586.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 990,
+      "timeSeconds": 32.991,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8802,
+          "bbox": {
+            "x1": 434.0,
+            "y1": 927.0,
+            "x2": 584.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8897,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 962.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1005,
+      "timeSeconds": 33.491,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8814,
+          "bbox": {
+            "x1": 438.0,
+            "y1": 927.0,
+            "x2": 587.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9064,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 961.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1020,
+      "timeSeconds": 33.991,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4441,
+          "bbox": {
+            "x1": 669.0,
+            "y1": 969.0,
+            "x2": 763.0,
+            "y2": 1050.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9066,
+          "bbox": {
+            "x1": 450.0,
+            "y1": 923.0,
+            "x2": 589.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1035,
+      "timeSeconds": 34.491,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.9155,
+          "bbox": {
+            "x1": 446.0,
+            "y1": 925.0,
+            "x2": 590.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1050,
+      "timeSeconds": 34.991,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4975,
+          "bbox": {
+            "x1": 701.0,
+            "y1": 956.0,
+            "x2": 798.0,
+            "y2": 1022.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1065,
+      "timeSeconds": 35.491,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.9547,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 959.0,
+            "x2": 799.0,
+            "y2": 1044.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1080,
+      "timeSeconds": 35.99,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.9044,
+          "bbox": {
+            "x1": 691.0,
+            "y1": 965.0,
+            "x2": 800.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1095,
+      "timeSeconds": 36.49,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.7696,
+          "bbox": {
+            "x1": 472.0,
+            "y1": 928.0,
+            "x2": 600.0,
+            "y2": 1026.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.855,
+          "bbox": {
+            "x1": 342.0,
+            "y1": 700.0,
+            "x2": 532.0,
+            "y2": 944.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9132,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 964.0,
+            "x2": 802.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1110,
+      "timeSeconds": 36.99,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.5701,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 922.0,
+            "x2": 596.0,
+            "y2": 1035.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.7979,
+          "bbox": {
+            "x1": 294.0,
+            "y1": 694.0,
+            "x2": 490.0,
+            "y2": 933.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1125,
+      "timeSeconds": 37.49,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8325,
+          "bbox": {
+            "x1": 312.0,
+            "y1": 700.0,
+            "x2": 499.0,
+            "y2": 946.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1140,
+      "timeSeconds": 37.99,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8539,
+          "bbox": {
+            "x1": 316.0,
+            "y1": 694.0,
+            "x2": 513.0,
+            "y2": 949.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1155,
+      "timeSeconds": 38.49,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.6611,
+          "bbox": {
+            "x1": 609.0,
+            "y1": 1078.0,
+            "x2": 840.0,
+            "y2": 1145.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8625,
+          "bbox": {
+            "x1": 323.0,
+            "y1": 695.0,
+            "x2": 516.0,
+            "y2": 937.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8881,
+          "bbox": {
+            "x1": 689.0,
+            "y1": 960.0,
+            "x2": 800.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1170,
+      "timeSeconds": 38.99,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.4035,
+          "bbox": {
+            "x1": 681.0,
+            "y1": 1085.0,
+            "x2": 839.0,
+            "y2": 1141.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8528,
+          "bbox": {
+            "x1": 458.0,
+            "y1": 929.0,
+            "x2": 599.0,
+            "y2": 1028.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8632,
+          "bbox": {
+            "x1": 335.0,
+            "y1": 695.0,
+            "x2": 522.0,
+            "y2": 942.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8953,
+          "bbox": {
+            "x1": 692.0,
+            "y1": 962.0,
+            "x2": 800.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1185,
+      "timeSeconds": 39.489,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8166,
+          "bbox": {
+            "x1": 314.0,
+            "y1": 709.0,
+            "x2": 488.0,
+            "y2": 938.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8868,
+          "bbox": {
+            "x1": 458.0,
+            "y1": 925.0,
+            "x2": 596.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9036,
+          "bbox": {
+            "x1": 691.0,
+            "y1": 961.0,
+            "x2": 801.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1200,
+      "timeSeconds": 39.989,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.5866,
+          "bbox": {
+            "x1": 421.0,
+            "y1": 754.0,
+            "x2": 568.0,
+            "y2": 948.0
+          }
+        },
+        {
+          "className": "book",
+          "confidence": 0.6556,
+          "bbox": {
+            "x1": 613.0,
+            "y1": 1081.0,
+            "x2": 854.0,
+            "y2": 1146.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8851,
+          "bbox": {
+            "x1": 689.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1044.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1215,
+      "timeSeconds": 40.489,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.6232,
+          "bbox": {
+            "x1": 612.0,
+            "y1": 1081.0,
+            "x2": 856.0,
+            "y2": 1147.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8486,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 960.0,
+            "x2": 805.0,
+            "y2": 1045.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1230,
+      "timeSeconds": 40.989,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.6277,
+          "bbox": {
+            "x1": 612.0,
+            "y1": 1082.0,
+            "x2": 856.0,
+            "y2": 1147.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8295,
+          "bbox": {
+            "x1": 689.0,
+            "y1": 959.0,
+            "x2": 807.0,
+            "y2": 1047.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1245,
+      "timeSeconds": 41.489,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.5503,
+          "bbox": {
+            "x1": 391.0,
+            "y1": 929.0,
+            "x2": 532.0,
+            "y2": 1038.0
+          }
+        },
+        {
+          "className": "book",
+          "confidence": 0.7003,
+          "bbox": {
+            "x1": 611.0,
+            "y1": 1079.0,
+            "x2": 852.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.7536,
+          "bbox": {
+            "x1": 682.0,
+            "y1": 956.0,
+            "x2": 807.0,
+            "y2": 1052.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1260,
+      "timeSeconds": 41.989,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.6107,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 596.0,
+            "x2": 863.0,
+            "y2": 766.0
+          }
+        },
+        {
+          "className": "book",
+          "confidence": 0.7217,
+          "bbox": {
+            "x1": 603.0,
+            "y1": 1077.0,
+            "x2": 864.0,
+            "y2": 1149.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8999,
+          "bbox": {
+            "x1": 445.0,
+            "y1": 924.0,
+            "x2": 587.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1275,
+      "timeSeconds": 42.489,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7325,
+          "bbox": {
+            "x1": 623.0,
+            "y1": 1070.0,
+            "x2": 869.0,
+            "y2": 1147.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.7952,
+          "bbox": {
+            "x1": 681.0,
+            "y1": 960.0,
+            "x2": 818.0,
+            "y2": 1049.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9078,
+          "bbox": {
+            "x1": 449.0,
+            "y1": 925.0,
+            "x2": 590.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1290,
+      "timeSeconds": 42.989,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.726,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1079.0,
+            "x2": 863.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8737,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 963.0,
+            "x2": 810.0,
+            "y2": 1045.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8863,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 928.0,
+            "x2": 590.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1305,
+      "timeSeconds": 43.488,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7344,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1078.0,
+            "x2": 863.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8689,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 962.0,
+            "x2": 810.0,
+            "y2": 1045.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8957,
+          "bbox": {
+            "x1": 440.0,
+            "y1": 925.0,
+            "x2": 590.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1320,
+      "timeSeconds": 43.988,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7408,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1078.0,
+            "x2": 862.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8823,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 808.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9067,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1335,
+      "timeSeconds": 44.488,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7585,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1077.0,
+            "x2": 860.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8686,
+          "bbox": {
+            "x1": 684.0,
+            "y1": 960.0,
+            "x2": 808.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9069,
+          "bbox": {
+            "x1": 439.0,
+            "y1": 923.0,
+            "x2": 587.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1350,
+      "timeSeconds": 44.988,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7498,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1077.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8739,
+          "bbox": {
+            "x1": 684.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9044,
+          "bbox": {
+            "x1": 438.0,
+            "y1": 924.0,
+            "x2": 587.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1365,
+      "timeSeconds": 45.488,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7504,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1077.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.877,
+          "bbox": {
+            "x1": 684.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9012,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 924.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1380,
+      "timeSeconds": 45.988,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.753,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1077.0,
+            "x2": 861.0,
+            "y2": 1147.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8782,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9037,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 924.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1395,
+      "timeSeconds": 46.488,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7493,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1077.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8696,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 807.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.908,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 923.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1410,
+      "timeSeconds": 46.987,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7546,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1077.0,
+            "x2": 859.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.862,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9057,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 923.0,
+            "x2": 590.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1425,
+      "timeSeconds": 47.487,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.755,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1078.0,
+            "x2": 859.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8692,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9082,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 922.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1440,
+      "timeSeconds": 47.987,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7416,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8563,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9078,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1455,
+      "timeSeconds": 48.487,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7418,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8609,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9098,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1470,
+      "timeSeconds": 48.987,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.742,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8698,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9086,
+          "bbox": {
+            "x1": 446.0,
+            "y1": 922.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1485,
+      "timeSeconds": 49.487,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7386,
+          "bbox": {
+            "x1": 605.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8665,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9069,
+          "bbox": {
+            "x1": 445.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1500,
+      "timeSeconds": 49.987,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7325,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8665,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1044.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9066,
+          "bbox": {
+            "x1": 446.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1515,
+      "timeSeconds": 50.487,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.7377,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8729,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 960.0,
+            "x2": 807.0,
+            "y2": 1043.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9094,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 923.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1530,
+      "timeSeconds": 50.986,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7419,
+          "bbox": {
+            "x1": 942.0,
+            "y1": 449.0,
+            "x2": 1088.0,
+            "y2": 796.0
+          }
+        },
+        {
+          "className": "book",
+          "confidence": 0.7469,
+          "bbox": {
+            "x1": 604.0,
+            "y1": 1078.0,
+            "x2": 861.0,
+            "y2": 1148.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.814,
+          "bbox": {
+            "x1": 683.0,
+            "y1": 957.0,
+            "x2": 804.0,
+            "y2": 1047.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9103,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 922.0,
+            "x2": 589.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1545,
+      "timeSeconds": 51.486,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.7227,
+          "bbox": {
+            "x1": 678.0,
+            "y1": 955.0,
+            "x2": 795.0,
+            "y2": 1038.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.7575,
+          "bbox": {
+            "x1": 892.0,
+            "y1": 479.0,
+            "x2": 1088.0,
+            "y2": 783.0
+          }
+        },
+        {
+          "className": "book",
+          "confidence": 0.7893,
+          "bbox": {
+            "x1": 611.0,
+            "y1": 1072.0,
+            "x2": 843.0,
+            "y2": 1146.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9105,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 922.0,
+            "x2": 588.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1560,
+      "timeSeconds": 51.986,
+      "detections": [
+        {
+          "className": "book",
+          "confidence": 0.6527,
+          "bbox": {
+            "x1": 726.0,
+            "y1": 1055.0,
+            "x2": 956.0,
+            "y2": 1140.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.7434,
+          "bbox": {
+            "x1": 907.0,
+            "y1": 470.0,
+            "x2": 1088.0,
+            "y2": 808.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8022,
+          "bbox": {
+            "x1": 683.0,
+            "y1": 954.0,
+            "x2": 798.0,
+            "y2": 1038.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9071,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 922.0,
+            "x2": 586.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1575,
+      "timeSeconds": 52.486,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8745,
+          "bbox": {
+            "x1": 685.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9052,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 922.0,
+            "x2": 586.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1590,
+      "timeSeconds": 52.986,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8892,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9048,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 922.0,
+            "x2": 587.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1605,
+      "timeSeconds": 53.486,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8977,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 960.0,
+            "x2": 805.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9056,
+          "bbox": {
+            "x1": 449.0,
+            "y1": 922.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1620,
+      "timeSeconds": 53.986,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.9026,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9054,
+          "bbox": {
+            "x1": 449.0,
+            "y1": 923.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1635,
+      "timeSeconds": 54.485,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8963,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 960.0,
+            "x2": 805.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9059,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1650,
+      "timeSeconds": 54.985,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8954,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1041.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9057,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 922.0,
+            "x2": 587.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1665,
+      "timeSeconds": 55.485,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8904,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 962.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9042,
+          "bbox": {
+            "x1": 448.0,
+            "y1": 923.0,
+            "x2": 588.0,
+            "y2": 1029.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1680,
+      "timeSeconds": 55.985,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8855,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 962.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9043,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 587.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1695,
+      "timeSeconds": 56.485,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8847,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 961.0,
+            "x2": 804.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.907,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 586.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1710,
+      "timeSeconds": 56.985,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8823,
+          "bbox": {
+            "x1": 686.0,
+            "y1": 961.0,
+            "x2": 805.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9034,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 923.0,
+            "x2": 586.0,
+            "y2": 1030.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1725,
+      "timeSeconds": 57.485,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.886,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 960.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.902,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 923.0,
+            "x2": 585.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1740,
+      "timeSeconds": 57.985,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8861,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 961.0,
+            "x2": 807.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8992,
+          "bbox": {
+            "x1": 443.0,
+            "y1": 924.0,
+            "x2": 585.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1755,
+      "timeSeconds": 58.484,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8832,
+          "bbox": {
+            "x1": 688.0,
+            "y1": 962.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8861,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 928.0,
+            "x2": 583.0,
+            "y2": 1031.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1770,
+      "timeSeconds": 58.984,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4414,
+          "bbox": {
+            "x1": 1009.0,
+            "y1": 899.0,
+            "x2": 1088.0,
+            "y2": 1097.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8852,
+          "bbox": {
+            "x1": 437.0,
+            "y1": 928.0,
+            "x2": 585.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8864,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 962.0,
+            "x2": 806.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1785,
+      "timeSeconds": 59.484,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.5801,
+          "bbox": {
+            "x1": 787.0,
+            "y1": 578.0,
+            "x2": 984.0,
+            "y2": 759.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.6861,
+          "bbox": {
+            "x1": 684.0,
+            "y1": 958.0,
+            "x2": 800.0,
+            "y2": 1049.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8886,
+          "bbox": {
+            "x1": 446.0,
+            "y1": 925.0,
+            "x2": 591.0,
+            "y2": 1032.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1800,
+      "timeSeconds": 59.984,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.9244,
+          "bbox": {
+            "x1": 450.0,
+            "y1": 925.0,
+            "x2": 590.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1815,
+      "timeSeconds": 60.484,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.5671,
+          "bbox": {
+            "x1": 550.0,
+            "y1": 534.0,
+            "x2": 745.0,
+            "y2": 771.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.5698,
+          "bbox": {
+            "x1": 395.0,
+            "y1": 892.0,
+            "x2": 551.0,
+            "y2": 1020.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.6871,
+          "bbox": {
+            "x1": 676.0,
+            "y1": 921.0,
+            "x2": 738.0,
+            "y2": 992.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1830,
+      "timeSeconds": 60.984,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4893,
+          "bbox": {
+            "x1": 538.0,
+            "y1": 578.0,
+            "x2": 753.0,
+            "y2": 816.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.5956,
+          "bbox": {
+            "x1": 672.0,
+            "y1": 988.0,
+            "x2": 723.0,
+            "y2": 1029.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1845,
+      "timeSeconds": 61.484,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.6013,
+          "bbox": {
+            "x1": 675.0,
+            "y1": 1017.0,
+            "x2": 725.0,
+            "y2": 1075.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8342,
+          "bbox": {
+            "x1": 709.0,
+            "y1": 957.0,
+            "x2": 806.0,
+            "y2": 1034.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1860,
+      "timeSeconds": 61.983,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7754,
+          "bbox": {
+            "x1": 412.0,
+            "y1": 715.0,
+            "x2": 568.0,
+            "y2": 929.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9387,
+          "bbox": {
+            "x1": 699.0,
+            "y1": 959.0,
+            "x2": 800.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1875,
+      "timeSeconds": 62.483,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8385,
+          "bbox": {
+            "x1": 441.0,
+            "y1": 922.0,
+            "x2": 605.0,
+            "y2": 1026.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.9069,
+          "bbox": {
+            "x1": 289.0,
+            "y1": 690.0,
+            "x2": 483.0,
+            "y2": 929.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9337,
+          "bbox": {
+            "x1": 696.0,
+            "y1": 960.0,
+            "x2": 801.0,
+            "y2": 1037.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1890,
+      "timeSeconds": 62.983,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.6707,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1029.0,
+            "x2": 703.0,
+            "y2": 1093.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7706,
+          "bbox": {
+            "x1": 447.0,
+            "y1": 925.0,
+            "x2": 617.0,
+            "y2": 1028.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.787,
+          "bbox": {
+            "x1": 319.0,
+            "y1": 716.0,
+            "x2": 488.0,
+            "y2": 930.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9434,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 958.0,
+            "x2": 799.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1905,
+      "timeSeconds": 63.483,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4211,
+          "bbox": {
+            "x1": 687.0,
+            "y1": 1086.0,
+            "x2": 811.0,
+            "y2": 1122.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.643,
+          "bbox": {
+            "x1": 502.0,
+            "y1": 769.0,
+            "x2": 684.0,
+            "y2": 957.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9457,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 959.0,
+            "x2": 796.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1920,
+      "timeSeconds": 63.983,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4273,
+          "bbox": {
+            "x1": 469.0,
+            "y1": 728.0,
+            "x2": 687.0,
+            "y2": 945.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.5815,
+          "bbox": {
+            "x1": 650.0,
+            "y1": 1027.0,
+            "x2": 707.0,
+            "y2": 1094.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9208,
+          "bbox": {
+            "x1": 699.0,
+            "y1": 959.0,
+            "x2": 797.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1935,
+      "timeSeconds": 64.483,
+      "detections": [
+        {
+          "className": "laptop",
+          "confidence": 0.8208,
+          "bbox": {
+            "x1": 462.0,
+            "y1": 931.0,
+            "x2": 604.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.8256,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1024.0,
+            "x2": 709.0,
+            "y2": 1086.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8563,
+          "bbox": {
+            "x1": 337.0,
+            "y1": 691.0,
+            "x2": 527.0,
+            "y2": 940.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9177,
+          "bbox": {
+            "x1": 701.0,
+            "y1": 961.0,
+            "x2": 797.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1950,
+      "timeSeconds": 64.983,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.6588,
+          "bbox": {
+            "x1": 649.0,
+            "y1": 1029.0,
+            "x2": 702.0,
+            "y2": 1082.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8207,
+          "bbox": {
+            "x1": 320.0,
+            "y1": 687.0,
+            "x2": 510.0,
+            "y2": 934.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8425,
+          "bbox": {
+            "x1": 457.0,
+            "y1": 931.0,
+            "x2": 599.0,
+            "y2": 1032.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9297,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 961.0,
+            "x2": 797.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1965,
+      "timeSeconds": 65.483,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.7135,
+          "bbox": {
+            "x1": 653.0,
+            "y1": 1024.0,
+            "x2": 707.0,
+            "y2": 1093.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8395,
+          "bbox": {
+            "x1": 324.0,
+            "y1": 686.0,
+            "x2": 511.0,
+            "y2": 937.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8752,
+          "bbox": {
+            "x1": 462.0,
+            "y1": 928.0,
+            "x2": 597.0,
+            "y2": 1029.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9465,
+          "bbox": {
+            "x1": 699.0,
+            "y1": 960.0,
+            "x2": 797.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1980,
+      "timeSeconds": 65.982,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.8688,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 959.0,
+            "x2": 796.0,
+            "y2": 1033.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8727,
+          "bbox": {
+            "x1": 338.0,
+            "y1": 689.0,
+            "x2": 523.0,
+            "y2": 942.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 1995,
+      "timeSeconds": 66.482,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4065,
+          "bbox": {
+            "x1": 658.0,
+            "y1": 1090.0,
+            "x2": 767.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8409,
+          "bbox": {
+            "x1": 351.0,
+            "y1": 696.0,
+            "x2": 534.0,
+            "y2": 933.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9423,
+          "bbox": {
+            "x1": 699.0,
+            "y1": 961.0,
+            "x2": 796.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2010,
+      "timeSeconds": 66.982,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4752,
+          "bbox": {
+            "x1": 649.0,
+            "y1": 1088.0,
+            "x2": 769.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.6732,
+          "bbox": {
+            "x1": 471.0,
+            "y1": 929.0,
+            "x2": 609.0,
+            "y2": 1020.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8527,
+          "bbox": {
+            "x1": 358.0,
+            "y1": 698.0,
+            "x2": 536.0,
+            "y2": 932.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9589,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 962.0,
+            "x2": 799.0,
+            "y2": 1040.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2025,
+      "timeSeconds": 67.482,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4399,
+          "bbox": {
+            "x1": 650.0,
+            "y1": 1086.0,
+            "x2": 779.0,
+            "y2": 1122.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.9036,
+          "bbox": {
+            "x1": 387.0,
+            "y1": 697.0,
+            "x2": 558.0,
+            "y2": 942.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9544,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 961.0,
+            "x2": 798.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2040,
+      "timeSeconds": 67.982,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4234,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1086.0,
+            "x2": 777.0,
+            "y2": 1122.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8661,
+          "bbox": {
+            "x1": 402.0,
+            "y1": 700.0,
+            "x2": 566.0,
+            "y2": 942.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9414,
+          "bbox": {
+            "x1": 696.0,
+            "y1": 960.0,
+            "x2": 799.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2055,
+      "timeSeconds": 68.482,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.461,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1086.0,
+            "x2": 775.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.9009,
+          "bbox": {
+            "x1": 393.0,
+            "y1": 698.0,
+            "x2": 560.0,
+            "y2": 940.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9423,
+          "bbox": {
+            "x1": 697.0,
+            "y1": 959.0,
+            "x2": 800.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2070,
+      "timeSeconds": 68.982,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.5952,
+          "bbox": {
+            "x1": 644.0,
+            "y1": 1085.0,
+            "x2": 776.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.7923,
+          "bbox": {
+            "x1": 412.0,
+            "y1": 713.0,
+            "x2": 585.0,
+            "y2": 943.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.8223,
+          "bbox": {
+            "x1": 600.0,
+            "y1": 985.0,
+            "x2": 663.0,
+            "y2": 1059.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9526,
+          "bbox": {
+            "x1": 697.0,
+            "y1": 958.0,
+            "x2": 800.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2085,
+      "timeSeconds": 69.481,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7966,
+          "bbox": {
+            "x1": 428.0,
+            "y1": 732.0,
+            "x2": 610.0,
+            "y2": 938.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.8995,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 961.0,
+            "x2": 798.0,
+            "y2": 1043.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2100,
+      "timeSeconds": 69.981,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.7888,
+          "bbox": {
+            "x1": 410.0,
+            "y1": 713.0,
+            "x2": 589.0,
+            "y2": 936.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9041,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 962.0,
+            "x2": 799.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2115,
+      "timeSeconds": 70.481,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8394,
+          "bbox": {
+            "x1": 401.0,
+            "y1": 706.0,
+            "x2": 574.0,
+            "y2": 932.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.912,
+          "bbox": {
+            "x1": 695.0,
+            "y1": 962.0,
+            "x2": 801.0,
+            "y2": 1042.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2130,
+      "timeSeconds": 70.981,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8446,
+          "bbox": {
+            "x1": 399.0,
+            "y1": 707.0,
+            "x2": 571.0,
+            "y2": 933.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9141,
+          "bbox": {
+            "x1": 695.0,
+            "y1": 962.0,
+            "x2": 801.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2145,
+      "timeSeconds": 71.481,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8668,
+          "bbox": {
+            "x1": 404.0,
+            "y1": 704.0,
+            "x2": 567.0,
+            "y2": 936.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9288,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 962.0,
+            "x2": 798.0,
+            "y2": 1041.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2160,
+      "timeSeconds": 71.981,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.9093,
+          "bbox": {
+            "x1": 378.0,
+            "y1": 696.0,
+            "x2": 556.0,
+            "y2": 940.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9221,
+          "bbox": {
+            "x1": 703.0,
+            "y1": 958.0,
+            "x2": 800.0,
+            "y2": 1040.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2175,
+      "timeSeconds": 72.481,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.6002,
+          "bbox": {
+            "x1": 643.0,
+            "y1": 1029.0,
+            "x2": 704.0,
+            "y2": 1089.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.6484,
+          "bbox": {
+            "x1": 471.0,
+            "y1": 929.0,
+            "x2": 602.0,
+            "y2": 1022.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8741,
+          "bbox": {
+            "x1": 367.0,
+            "y1": 697.0,
+            "x2": 545.0,
+            "y2": 936.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9493,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 961.0,
+            "x2": 798.0,
+            "y2": 1039.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2190,
+      "timeSeconds": 72.981,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4575,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1087.0,
+            "x2": 771.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.525,
+          "bbox": {
+            "x1": 642.0,
+            "y1": 1031.0,
+            "x2": 700.0,
+            "y2": 1092.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7957,
+          "bbox": {
+            "x1": 470.0,
+            "y1": 928.0,
+            "x2": 600.0,
+            "y2": 1028.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8632,
+          "bbox": {
+            "x1": 363.0,
+            "y1": 696.0,
+            "x2": 542.0,
+            "y2": 932.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9443,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 961.0,
+            "x2": 798.0,
+            "y2": 1040.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2205,
+      "timeSeconds": 73.48,
+      "detections": [
+        {
+          "className": "cup",
+          "confidence": 0.7542,
+          "bbox": {
+            "x1": 645.0,
+            "y1": 1031.0,
+            "x2": 700.0,
+            "y2": 1093.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8234,
+          "bbox": {
+            "x1": 352.0,
+            "y1": 692.0,
+            "x2": 537.0,
+            "y2": 929.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8423,
+          "bbox": {
+            "x1": 464.0,
+            "y1": 931.0,
+            "x2": 603.0,
+            "y2": 1029.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9367,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 962.0,
+            "x2": 798.0,
+            "y2": 1039.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2220,
+      "timeSeconds": 73.98,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.8423,
+          "bbox": {
+            "x1": 324.0,
+            "y1": 685.0,
+            "x2": 512.0,
+            "y2": 935.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.889,
+          "bbox": {
+            "x1": 457.0,
+            "y1": 926.0,
+            "x2": 602.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.8973,
+          "bbox": {
+            "x1": 650.0,
+            "y1": 1030.0,
+            "x2": 711.0,
+            "y2": 1088.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9272,
+          "bbox": {
+            "x1": 699.0,
+            "y1": 960.0,
+            "x2": 796.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2235,
+      "timeSeconds": 74.48,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.6087,
+          "bbox": {
+            "x1": 654.0,
+            "y1": 1088.0,
+            "x2": 774.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8391,
+          "bbox": {
+            "x1": 326.0,
+            "y1": 688.0,
+            "x2": 511.0,
+            "y2": 933.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9154,
+          "bbox": {
+            "x1": 452.0,
+            "y1": 925.0,
+            "x2": 600.0,
+            "y2": 1031.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9212,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1032.0,
+            "x2": 709.0,
+            "y2": 1084.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9297,
+          "bbox": {
+            "x1": 694.0,
+            "y1": 959.0,
+            "x2": 797.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2250,
+      "timeSeconds": 74.98,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.5748,
+          "bbox": {
+            "x1": 654.0,
+            "y1": 1088.0,
+            "x2": 775.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.7333,
+          "bbox": {
+            "x1": 496.0,
+            "y1": 936.0,
+            "x2": 608.0,
+            "y2": 1024.0
+          }
+        },
+        {
+          "className": "person",
+          "confidence": 0.8597,
+          "bbox": {
+            "x1": 393.0,
+            "y1": 707.0,
+            "x2": 554.0,
+            "y2": 943.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9312,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1032.0,
+            "x2": 709.0,
+            "y2": 1085.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9371,
+          "bbox": {
+            "x1": 695.0,
+            "y1": 959.0,
+            "x2": 796.0,
+            "y2": 1036.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2265,
+      "timeSeconds": 75.48,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4812,
+          "bbox": {
+            "x1": 654.0,
+            "y1": 1087.0,
+            "x2": 776.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9084,
+          "bbox": {
+            "x1": 698.0,
+            "y1": 960.0,
+            "x2": 797.0,
+            "y2": 1037.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9162,
+          "bbox": {
+            "x1": 647.0,
+            "y1": 1032.0,
+            "x2": 709.0,
+            "y2": 1087.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2280,
+      "timeSeconds": 75.98,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.4506,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1087.0,
+            "x2": 776.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.8433,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1031.0,
+            "x2": 708.0,
+            "y2": 1089.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9194,
+          "bbox": {
+            "x1": 697.0,
+            "y1": 960.0,
+            "x2": 797.0,
+            "y2": 1037.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2295,
+      "timeSeconds": 76.48,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4159,
+          "bbox": {
+            "x1": 633.0,
+            "y1": 636.0,
+            "x2": 788.0,
+            "y2": 798.0
+          }
+        },
+        {
+          "className": "dish",
+          "confidence": 0.4582,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1088.0,
+            "x2": 775.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9083,
+          "bbox": {
+            "x1": 697.0,
+            "y1": 958.0,
+            "x2": 800.0,
+            "y2": 1037.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9368,
+          "bbox": {
+            "x1": 641.0,
+            "y1": 1031.0,
+            "x2": 709.0,
+            "y2": 1086.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2310,
+      "timeSeconds": 76.979,
+      "detections": [
+        {
+          "className": "dish",
+          "confidence": 0.6034,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1088.0,
+            "x2": 775.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.6938,
+          "bbox": {
+            "x1": 656.0,
+            "y1": 1028.0,
+            "x2": 706.0,
+            "y2": 1083.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9019,
+          "bbox": {
+            "x1": 444.0,
+            "y1": 925.0,
+            "x2": 595.0,
+            "y2": 1035.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2325,
+      "timeSeconds": 77.479,
+      "detections": [
+        {
+          "className": "person",
+          "confidence": 0.4689,
+          "bbox": {
+            "x1": 913.0,
+            "y1": 565.0,
+            "x2": 1070.0,
+            "y2": 771.0
+          }
+        },
+        {
+          "className": "dish",
+          "confidence": 0.6698,
+          "bbox": {
+            "x1": 652.0,
+            "y1": 1087.0,
+            "x2": 776.0,
+            "y2": 1121.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.7841,
+          "bbox": {
+            "x1": 696.0,
+            "y1": 961.0,
+            "x2": 811.0,
+            "y2": 1035.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9093,
+          "bbox": {
+            "x1": 450.0,
+            "y1": 923.0,
+            "x2": 589.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9148,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1032.0,
+            "x2": 710.0,
+            "y2": 1083.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2340,
+      "timeSeconds": 77.979,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4243,
+          "bbox": {
+            "x1": 667.0,
+            "y1": 988.0,
+            "x2": 775.0,
+            "y2": 1058.0
+          }
+        },
+        {
+          "className": "dish",
+          "confidence": 0.6637,
+          "bbox": {
+            "x1": 652.0,
+            "y1": 1087.0,
+            "x2": 774.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.8845,
+          "bbox": {
+            "x1": 434.0,
+            "y1": 926.0,
+            "x2": 596.0,
+            "y2": 1032.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.9034,
+          "bbox": {
+            "x1": 648.0,
+            "y1": 1032.0,
+            "x2": 709.0,
+            "y2": 1083.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.932,
+          "bbox": {
+            "x1": 697.0,
+            "y1": 960.0,
+            "x2": 802.0,
+            "y2": 1039.0
+          }
+        }
+      ]
+    },
+    {
+      "frameIndex": 2355,
+      "timeSeconds": 78.479,
+      "detections": [
+        {
+          "className": "bag",
+          "confidence": 0.4544,
+          "bbox": {
+            "x1": 667.0,
+            "y1": 987.0,
+            "x2": 773.0,
+            "y2": 1057.0
+          }
+        },
+        {
+          "className": "dish",
+          "confidence": 0.6896,
+          "bbox": {
+            "x1": 651.0,
+            "y1": 1087.0,
+            "x2": 774.0,
+            "y2": 1120.0
+          }
+        },
+        {
+          "className": "cup",
+          "confidence": 0.8907,
+          "bbox": {
+            "x1": 649.0,
+            "y1": 1032.0,
+            "x2": 709.0,
+            "y2": 1082.0
+          }
+        },
+        {
+          "className": "laptop",
+          "confidence": 0.9059,
+          "bbox": {
+            "x1": 442.0,
+            "y1": 923.0,
+            "x2": 591.0,
+            "y2": 1030.0
+          }
+        },
+        {
+          "className": "bag",
+          "confidence": 0.9208,
+          "bbox": {
+            "x1": 695.0,
+            "y1": 960.0,
+            "x2": 800.0,
+            "y2": 1039.0
+          }
+        }
+      ]
+    }
+  ]
+}

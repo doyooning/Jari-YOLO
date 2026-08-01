@@ -1,0 +1,5508 @@
+{
+  "sourceId": "camera-a",
+  "sourceName": "카메라 A",
+  "width": 1088,
+  "height": 1920,
+  "fps": 30.008,
+  "durationSeconds": 78.479,
+  "videoFileName": "camera-a.mp4",
+  "warnings": [],
+  "samples": [
+    {
+      "timeSeconds": 0.0,
+      "frameIndex": 0,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 0.5,
+      "frameIndex": 15,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 1.0,
+      "frameIndex": 30,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 1.5,
+      "frameIndex": 45,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 1.999,
+      "frameIndex": 60,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 2.499,
+      "frameIndex": 75,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 2.999,
+      "frameIndex": 90,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 3.499,
+      "frameIndex": 105,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 3.999,
+      "frameIndex": 120,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 4.499,
+      "frameIndex": 135,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 4.999,
+      "frameIndex": 150,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 5.499,
+      "frameIndex": 165,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 5.998,
+      "frameIndex": 180,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 6.498,
+      "frameIndex": 195,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 6.998,
+      "frameIndex": 210,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 7.498,
+      "frameIndex": 225,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 7.998,
+      "frameIndex": 240,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 8.498,
+      "frameIndex": 255,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 8.998,
+      "frameIndex": 270,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 9.497,
+      "frameIndex": 285,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 9.997,
+      "frameIndex": 300,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 10.497,
+      "frameIndex": 315,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 10.997,
+      "frameIndex": 330,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 11.497,
+      "frameIndex": 345,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 11.997,
+      "frameIndex": 360,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 12.497,
+      "frameIndex": 375,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 12.997,
+      "frameIndex": 390,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 13.496,
+      "frameIndex": 405,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 13.996,
+      "frameIndex": 420,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 14.496,
+      "frameIndex": 435,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 14.996,
+      "frameIndex": 450,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 15.496,
+      "frameIndex": 465,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 15.996,
+      "frameIndex": 480,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 16.496,
+      "frameIndex": 495,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 16.995,
+      "frameIndex": 510,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 17.495,
+      "frameIndex": 525,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 17.995,
+      "frameIndex": 540,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 18.495,
+      "frameIndex": 555,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 18.995,
+      "frameIndex": 570,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 19.495,
+      "frameIndex": 585,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 19.995,
+      "frameIndex": 600,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 20.495,
+      "frameIndex": 615,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 20.994,
+      "frameIndex": 630,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 21.494,
+      "frameIndex": 645,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 21.994,
+      "frameIndex": 660,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 22.494,
+      "frameIndex": 675,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 22.994,
+      "frameIndex": 690,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 23.494,
+      "frameIndex": 705,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 23.994,
+      "frameIndex": 720,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 24.493,
+      "frameIndex": 735,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 24.993,
+      "frameIndex": 750,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "laptop",
+            "person"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 25.493,
+      "frameIndex": 765,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 25.993,
+      "frameIndex": 780,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 26.493,
+      "frameIndex": 795,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 2,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 26.993,
+      "frameIndex": 810,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 27.493,
+      "frameIndex": 825,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 27.993,
+      "frameIndex": 840,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 28.492,
+      "frameIndex": 855,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 28.992,
+      "frameIndex": 870,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 29.492,
+      "frameIndex": 885,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 29.992,
+      "frameIndex": 900,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 30.492,
+      "frameIndex": 915,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 30.992,
+      "frameIndex": 930,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 31.492,
+      "frameIndex": 945,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 31.991,
+      "frameIndex": 960,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 32.491,
+      "frameIndex": 975,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 32.991,
+      "frameIndex": 990,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 33.491,
+      "frameIndex": 1005,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 33.991,
+      "frameIndex": 1020,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 34.491,
+      "frameIndex": 1035,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 34.991,
+      "frameIndex": 1050,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 35.491,
+      "frameIndex": 1065,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 35.99,
+      "frameIndex": 1080,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 36.49,
+      "frameIndex": 1095,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 36.99,
+      "frameIndex": 1110,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 37.49,
+      "frameIndex": 1125,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 37.99,
+      "frameIndex": 1140,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 38.49,
+      "frameIndex": 1155,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "objectLabels": [
+            "책",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 38.99,
+      "frameIndex": 1170,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "objectLabels": [
+            "책",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 39.489,
+      "frameIndex": 1185,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 39.989,
+      "frameIndex": 1200,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "objectLabels": [
+            "책",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 40.489,
+      "frameIndex": 1215,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 40.989,
+      "frameIndex": 1230,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 41.489,
+      "frameIndex": 1245,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 41.989,
+      "frameIndex": 1260,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 42.489,
+      "frameIndex": 1275,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 42.989,
+      "frameIndex": 1290,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 43.488,
+      "frameIndex": 1305,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 43.988,
+      "frameIndex": 1320,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 44.488,
+      "frameIndex": 1335,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 44.988,
+      "frameIndex": 1350,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 45.488,
+      "frameIndex": 1365,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 45.988,
+      "frameIndex": 1380,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 46.488,
+      "frameIndex": 1395,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 46.987,
+      "frameIndex": 1410,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 47.487,
+      "frameIndex": 1425,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 47.987,
+      "frameIndex": 1440,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 48.487,
+      "frameIndex": 1455,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 48.987,
+      "frameIndex": 1470,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 49.487,
+      "frameIndex": 1485,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 49.987,
+      "frameIndex": 1500,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 50.487,
+      "frameIndex": 1515,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 50.986,
+      "frameIndex": 1530,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 51.486,
+      "frameIndex": 1545,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 51.986,
+      "frameIndex": 1560,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "book"
+          ],
+          "objectLabels": [
+            "책"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 52.486,
+      "frameIndex": 1575,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 52.986,
+      "frameIndex": 1590,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 53.486,
+      "frameIndex": 1605,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 53.986,
+      "frameIndex": 1620,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 54.485,
+      "frameIndex": 1635,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 54.985,
+      "frameIndex": 1650,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 55.485,
+      "frameIndex": 1665,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 55.985,
+      "frameIndex": 1680,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 56.485,
+      "frameIndex": 1695,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 56.985,
+      "frameIndex": 1710,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 57.485,
+      "frameIndex": 1725,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 57.985,
+      "frameIndex": 1740,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 58.484,
+      "frameIndex": 1755,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 58.984,
+      "frameIndex": 1770,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 59.484,
+      "frameIndex": 1785,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 59.984,
+      "frameIndex": 1800,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 60.484,
+      "frameIndex": 1815,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "laptop"
+          ],
+          "objectLabels": [
+            "컵",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 60.984,
+      "frameIndex": 1830,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup"
+          ],
+          "objectLabels": [
+            "컵"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 61.484,
+      "frameIndex": 1845,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup"
+          ],
+          "objectLabels": [
+            "컵"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 61.983,
+      "frameIndex": 1860,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 62.483,
+      "frameIndex": 1875,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 62.983,
+      "frameIndex": 1890,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 63.483,
+      "frameIndex": 1905,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 63.983,
+      "frameIndex": 1920,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 64.483,
+      "frameIndex": 1935,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 64.983,
+      "frameIndex": 1950,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 65.483,
+      "frameIndex": 1965,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 65.982,
+      "frameIndex": 1980,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 66.482,
+      "frameIndex": 1995,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 66.982,
+      "frameIndex": 2010,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 67.482,
+      "frameIndex": 2025,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 67.982,
+      "frameIndex": 2040,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 68.482,
+      "frameIndex": 2055,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 68.982,
+      "frameIndex": 2070,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "bag",
+            "cup"
+          ],
+          "objectLabels": [
+            "가방",
+            "컵"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 69.481,
+      "frameIndex": 2085,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 69.981,
+      "frameIndex": 2100,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 70.481,
+      "frameIndex": 2115,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 70.981,
+      "frameIndex": 2130,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 71.481,
+      "frameIndex": 2145,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 71.981,
+      "frameIndex": 2160,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 72.481,
+      "frameIndex": 2175,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 72.981,
+      "frameIndex": 2190,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 73.48,
+      "frameIndex": 2205,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 73.98,
+      "frameIndex": 2220,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 74.48,
+      "frameIndex": 2235,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 74.98,
+      "frameIndex": 2250,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish",
+            "person"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시",
+            "사람"
+          ],
+          "personCount": 1,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 75.48,
+      "frameIndex": 2265,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 75.98,
+      "frameIndex": 2280,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 76.48,
+      "frameIndex": 2295,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 76.979,
+      "frameIndex": 2310,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 77.479,
+      "frameIndex": 2325,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 77.979,
+      "frameIndex": 2340,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 78.479,
+      "frameIndex": 2355,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "BELONGINGS_ONLY",
+          "statusLabel": "소지품만 있음",
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag",
+            "laptop"
+          ],
+          "objectLabels": [
+            "가방",
+            "노트북"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    }
+  ]
+}

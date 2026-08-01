@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>frame grid</title>
+<style>
+  body { margin:0; padding:8px; background:#111; color:#eee;
+         font-family: ui-monospace, Consolas, monospace; }
+  .wrap { display:flex; gap:10px; }
+  .item { position:relative; }
+  .cap { font-size:12px; color:#9ca3af; margin-bottom:3px; }
+  canvas { display:block; background:#000; }
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const SRC = q.get('src') || 'cam-a.mp4';
+const TIMES = (q.get('t') || '0').split(',').map(Number);
+const H = Number(q.get('h') || 800);          // 표시 높이(px)
+const GRID = Number(q.get('grid') || 100);    // 격자 간격(원본 px)
+const ROI = q.get('roi');                     // JSON 배열 문자열(선택)
+
+function makeVideo() {
+  return new Promise((res, rej) => {
+    const v = document.createElement('video');
+    v.src = SRC; v.muted = true; v.preload = 'auto';
+    v.addEventListener('loadeddata', () => res(v), { once: true });
+    v.addEventListener('error', rej, { once: true });
+  });
+}
+function seek(v, t) {
+  return new Promise((res) => {
+    v.addEventListener('seeked', () => res(), { once: true });
+    v.currentTime = t;
+  });
+}
+
+(async () => {
+  const v = await makeVideo();
+  const nw = v.videoWidth, nh = v.videoHeight;
+
+  // 크롭 영역(원본 좌표). 지정 안 하면 전체.
+  const CX = Number(q.get('cx') || 0);
+  const CY = Number(q.get('cy') || 0);
+  const CW = Number(q.get('cw') || nw);
+  const CH = Number(q.get('ch') || nh);
+
+  const scale = H / CH;
+  const W = Math.round(CW * scale);
+  const wrap = document.getElementById('wrap');
+
+  // 원본 좌표 → 캔버스 좌표
+  const sx = (x) => (x - CX) * scale;
+  const sy = (y) => (y - CY) * scale;
+
+  for (const t of TIMES) {
+    await seek(v, t);
+    const item = document.createElement('div');
+    item.className = 'item';
+    const cap = document.createElement('div');
+    cap.className = 'cap';
+    cap.textContent = `${SRC} t=${t}s 원본 ${nw}x${nh} 크롭 [${CX},${CY},${CX+CW},${CY+CH}] 격자 ${GRID}px`;
+    const c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    const g = c.getContext('2d');
+    g.drawImage(v, CX, CY, CW, CH, 0, 0, W, H);
+
+    // 격자
+    g.lineWidth = 1;
+    g.font = '11px monospace';
+    const x0 = Math.ceil(CX / GRID) * GRID, x1 = CX + CW;
+    const y0 = Math.ceil(CY / GRID) * GRID, y1 = CY + CH;
+    for (let x = x0; x <= x1; x += GRID) {
+      const px = Math.round(sx(x)) + 0.5;
+      g.strokeStyle = (x % (GRID * 5) === 0) ? 'rgba(255,80,80,0.9)' : 'rgba(255,255,255,0.30)';
+      g.beginPath(); g.moveTo(px, 0); g.lineTo(px, H); g.stroke();
+      g.fillStyle = '#fff'; g.fillRect(px - 15, 0, 32, 13);
+      g.fillStyle = '#000'; g.fillText(String(x), px - 13, 10);
+    }
+    for (let y = y0; y <= y1; y += GRID) {
+      const py = Math.round(sy(y)) + 0.5;
+      g.strokeStyle = (y % (GRID * 5) === 0) ? 'rgba(255,80,80,0.9)' : 'rgba(255,255,255,0.30)';
+      g.beginPath(); g.moveTo(0, py); g.lineTo(W, py); g.stroke();
+      g.fillStyle = '#fff'; g.fillRect(0, py - 7, 38, 13);
+      g.fillStyle = '#000'; g.fillText(String(y), 2, py + 4);
+    }
+
+    // ROI 미리보기 (선택)
+    if (ROI) {
+      const zones = JSON.parse(ROI);
+      for (const z of zones) {
+        g.strokeStyle = z.color; g.lineWidth = 3;
+        g.beginPath();
+        z.points.forEach(([x, y], i) => {
+          i === 0 ? g.moveTo(sx(x), sy(y)) : g.lineTo(sx(x), sy(y));
+        });
+        g.closePath(); g.stroke();
+        g.fillStyle = z.color; g.globalAlpha = 0.15; g.fill(); g.globalAlpha = 1;
+        g.fillStyle = z.color; g.font = 'bold 15px monospace';
+        g.fillText(z.label, sx(z.points[0][0]) + 4, sy(z.points[0][1]) - 5);
+      }
+    }
+
+    item.appendChild(cap); item.appendChild(c);
+    wrap.appendChild(item);
+  }
+  document.title = 'ready';
+})();
+</script>
+</body>
+</html>
