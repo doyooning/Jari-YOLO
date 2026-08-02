@@ -605,9 +605,13 @@
           "name": "1번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "laptop"
+          ],
+          "objectLabels": [
+            "노트북"
+          ],
           "personCount": 0,
           "reason": null
         },
@@ -667,16 +671,18 @@
           "name": "1번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "BELONGINGS_ONLY",
+          "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
-            "laptop"
+            "laptop",
+            "person"
           ],
           "objectLabels": [
             "가방",
-            "노트북"
+            "노트북",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -735,18 +741,20 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
-          "rawStatus": "BELONGINGS_ONLY",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
-            "laptop"
+            "laptop",
+            "person"
           ],
           "objectLabels": [
             "가방",
-            "노트북"
+            "노트북",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -769,18 +777,20 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
-          "rawStatus": "BELONGINGS_ONLY",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
-            "laptop"
+            "laptop",
+            "person"
           ],
           "objectLabels": [
             "가방",
-            "노트북"
+            "노트북",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -803,18 +813,20 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
-          "rawStatus": "BELONGINGS_ONLY",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
-            "laptop"
+            "laptop",
+            "person"
           ],
           "objectLabels": [
             "가방",
-            "노트북"
+            "노트북",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -837,8 +849,8 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
             "bag",
@@ -871,8 +883,8 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
             "bag",
@@ -905,8 +917,8 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
@@ -941,8 +953,8 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "BELONGINGS_ONLY",
-          "statusLabel": "소지품만 있음",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
@@ -1015,16 +1027,18 @@
           "name": "1번 테이블",
           "status": "OCCUPIED",
           "statusLabel": "이용 중",
-          "rawStatus": "BELONGINGS_ONLY",
+          "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
-            "laptop"
+            "laptop",
+            "person"
           ],
           "objectLabels": [
             "가방",
-            "노트북"
+            "노트북",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -1051,10 +1065,12 @@
           "statusLabel": "이용 중",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag"
+            "bag",
+            "laptop"
           ],
           "objectLabels": [
-            "가방"
+            "가방",
+            "노트북"
           ],
           "personCount": 0,
           "reason": null
@@ -1109,9 +1125,13 @@
           "name": "1번 테이블",
           "status": "OCCUPIED",
           "statusLabel": "이용 중",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
+          "rawStatus": "BELONGINGS_ONLY",
+          "objects": [
+            "bag"
+          ],
+          "objectLabels": [
+            "가방"
+          ],
           "personCount": 0,
           "reason": null
         },
@@ -1131,6 +1151,40 @@
     {
       "timeSeconds": 18.495,
       "frameIndex": 555,
+      "tables": [
+        {
+          "tableId": 1,
+          "name": "1번 테이블",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "cup",
+            "dish"
+          ],
+          "objectLabels": [
+            "컵",
+            "접시"
+          ],
+          "personCount": 0,
+          "reason": null
+        },
+        {
+          "tableId": 2,
+          "name": "2번 테이블",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "timeSeconds": 18.995,
+      "frameIndex": 570,
       "tables": [
         {
           "tableId": 1,
@@ -1157,48 +1211,20 @@
       ]
     },
     {
-      "timeSeconds": 18.995,
-      "frameIndex": 570,
-      "tables": [
-        {
-          "tableId": 1,
-          "name": "1번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
-          "personCount": 0,
-          "reason": null
-        },
-        {
-          "tableId": 2,
-          "name": "2번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
-          "personCount": 0,
-          "reason": null
-        }
-      ]
-    },
-    {
       "timeSeconds": 19.495,
       "frameIndex": 585,
       "tables": [
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
-          "rawStatus": "BELONGINGS_ONLY",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "OCCUPIED",
           "objects": [
-            "bag"
+            "cup"
           ],
           "objectLabels": [
-            "가방"
+            "컵"
           ],
           "personCount": 0,
           "reason": null
@@ -1223,18 +1249,16 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
-          "rawStatus": "OCCUPIED",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
+          "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "person"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "사람"
+            "가방"
           ],
-          "personCount": 1,
+          "personCount": 0,
           "reason": null
         },
         {
@@ -1257,8 +1281,8 @@
         {
           "tableId": 1,
           "name": "1번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
             "bag",
@@ -1634,10 +1658,14 @@
           "name": "2번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
-          "personCount": 0,
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
           "reason": null
         }
       ]
@@ -1702,14 +1730,10 @@
           "name": "2번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "OCCUPIED",
-          "objects": [
-            "person"
-          ],
-          "objectLabels": [
-            "사람"
-          ],
-          "personCount": 2,
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
           "reason": null
         }
       ]
@@ -1789,9 +1813,11 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
+            "bag",
             "laptop"
           ],
           "objectLabels": [
+            "가방",
             "노트북"
           ],
           "personCount": 0,
@@ -2195,11 +2221,9 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
             "laptop"
           ],
           "objectLabels": [
-            "가방",
             "노트북"
           ],
           "personCount": 0,
@@ -2291,14 +2315,16 @@
           "name": "1번 테이블",
           "status": "BELONGINGS_ONLY",
           "statusLabel": "소지품만 있음",
-          "rawStatus": "BELONGINGS_ONLY",
+          "rawStatus": "OCCUPIED",
           "objects": [
-            "bag"
+            "bag",
+            "person"
           ],
           "objectLabels": [
-            "가방"
+            "가방",
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         },
         {
@@ -2338,10 +2364,14 @@
           "name": "2번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "AVAILABLE",
-          "objects": [],
-          "objectLabels": [],
-          "personCount": 0,
+          "rawStatus": "OCCUPIED",
+          "objects": [
+            "person"
+          ],
+          "objectLabels": [
+            "사람"
+          ],
+          "personCount": 1,
           "reason": null
         }
       ]
@@ -2357,12 +2387,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -2374,9 +2402,11 @@
           "statusLabel": "이용 가능",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -2393,21 +2423,17 @@
           "name": "1번 테이블",
           "status": "BELONGINGS_ONLY",
           "statusLabel": "소지품만 있음",
-          "rawStatus": "BELONGINGS_ONLY",
-          "objects": [
-            "laptop"
-          ],
-          "objectLabels": [
-            "노트북"
-          ],
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
           "personCount": 0,
           "reason": null
         },
         {
           "tableId": 2,
           "name": "2번 테이블",
-          "status": "AVAILABLE",
-          "statusLabel": "이용 가능",
+          "status": "OCCUPIED",
+          "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
             "person"
@@ -2442,9 +2468,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -2474,9 +2502,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -2550,11 +2580,9 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "book",
             "person"
           ],
           "objectLabels": [
-            "책",
             "사람"
           ],
           "personCount": 1,
@@ -3479,11 +3507,9 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
             "laptop"
           ],
           "objectLabels": [
-            "가방",
             "노트북"
           ],
           "personCount": 0,
@@ -4144,14 +4170,10 @@
           "name": "2번 테이블",
           "status": "AVAILABLE",
           "statusLabel": "이용 가능",
-          "rawStatus": "OCCUPIED",
-          "objects": [
-            "person"
-          ],
-          "objectLabels": [
-            "사람"
-          ],
-          "personCount": 1,
+          "rawStatus": "AVAILABLE",
+          "objects": [],
+          "objectLabels": [],
+          "personCount": 0,
           "reason": null
         }
       ]
@@ -4182,12 +4204,12 @@
           "statusLabel": "이용 가능",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup"
+            "person"
           ],
           "objectLabels": [
-            "컵"
+            "사람"
           ],
-          "personCount": 0,
+          "personCount": 1,
           "reason": null
         }
       ]
@@ -4214,8 +4236,8 @@
         {
           "tableId": 2,
           "name": "2번 테이블",
-          "status": "OCCUPIED",
-          "statusLabel": "이용 중",
+          "status": "AVAILABLE",
+          "statusLabel": "이용 가능",
           "rawStatus": "OCCUPIED",
           "objects": [
             "person"
@@ -4239,12 +4261,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -4277,12 +4297,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -4294,11 +4312,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup",
+            "dish",
             "person"
           ],
           "objectLabels": [
-            "컵",
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4370,11 +4388,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup",
+            "dish",
             "person"
           ],
           "objectLabels": [
-            "컵",
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4411,10 +4429,12 @@
           "rawStatus": "OCCUPIED",
           "objects": [
             "cup",
+            "dish",
             "person"
           ],
           "objectLabels": [
             "컵",
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4528,9 +4548,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4587,12 +4609,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -4680,10 +4700,12 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "cup",
             "dish",
             "person"
           ],
           "objectLabels": [
+            "컵",
             "접시",
             "사람"
           ],
@@ -4796,9 +4818,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4832,9 +4856,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4868,9 +4894,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4904,9 +4932,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4940,9 +4970,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4976,9 +5008,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
+            "dish",
             "person"
           ],
           "objectLabels": [
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -4997,12 +5031,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -5014,11 +5046,11 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup",
+            "dish",
             "person"
           ],
           "objectLabels": [
-            "컵",
+            "접시",
             "사람"
           ],
           "personCount": 1,
@@ -5037,12 +5069,10 @@
           "statusLabel": "소지품만 있음",
           "rawStatus": "BELONGINGS_ONLY",
           "objects": [
-            "bag",
-            "laptop"
+            "bag"
           ],
           "objectLabels": [
-            "가방",
-            "노트북"
+            "가방"
           ],
           "personCount": 0,
           "reason": null
@@ -5054,12 +5084,10 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup",
             "dish",
             "person"
           ],
           "objectLabels": [
-            "컵",
             "접시",
             "사람"
           ],
@@ -5372,11 +5400,9 @@
           "statusLabel": "이용 중",
           "rawStatus": "OCCUPIED",
           "objects": [
-            "cup",
             "dish"
           ],
           "objectLabels": [
-            "컵",
             "접시"
           ],
           "personCount": 0,
