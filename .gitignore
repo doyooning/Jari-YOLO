@@ -25,6 +25,7 @@ frontend/public/tmp/*.webm
 
 # 원본/결과 영상 (용량이 커서 git 에 넣지 않는다)
 dataset/*.mp4
+dataset/**
 
 prompt/
 
